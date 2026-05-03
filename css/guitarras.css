@@ -1,0 +1,141 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #121212;
+    color: #F5F5F5;
+    font-family: Arial, Verdana, sans-serif;
+    font-size: 16px;
+}
+
+.encabezado {
+    background-color:  #B22222;
+    text-align: center;
+    padding: 40px;
+    border-bottom: 4px;
+    border-bottom-style: solid;
+    border-bottom-color: #D4AF37;
+}
+
+.titulo {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 72px;
+    letter-spacing: 14px;
+    color: #D4AF37;
+    text-shadow: 3px 3px 10px rgba(0,0,0,0.7);
+}
+
+.subtitulo {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 18px;
+    color: #F5F5F5;
+    margin-top: 6px;
+    font-style: italic;
+}
+
+.menu {
+    background-color: #1E1E1E;
+    border-bottom: 2px solid #B22222;
+}
+
+.tabla_nav {
+    margin: 0 auto;
+    border-collapse: collapse;
+}
+
+.tabla_nav td {
+    padding: 0;
+}
+
+.tabla_nav a {
+    display: block;
+    color: #F5F5F5;
+    text-decoration: none;
+    padding: 14px;
+    font-size: 14px;
+    font-family: Verdana, Arial, sans-serif;
+}
+
+.tabla_nav a:hover {
+    color: #D4AF37;
+}
+
+.padre {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+.hijo h2 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 34px;
+    color: #D4AF37;
+    margin-bottom: 10px;
+}
+
+.hijo  p {
+    margin-bottom: 28px;
+    color: #aaa;
+}
+
+.guitarra{
+    background-color: #1E1E1E;
+    border: 1px;
+    border-style: solid;
+    border-color: #3A3A3A;
+}
+
+.guitarras td {
+    padding: 10px;          
+    vertical-align: top;    
+    width: 33.33%;         
+
+}
+
+.guitarra .imagen_guitarra{
+    width: 100%;            
+    height: auto;           
+    object-fit: cover;      
+    display: block;
+    aspect-ratio: 4 / 3;
+    border-bottom: 2px solid #D4AF37; 
+}
+
+.guitarra .descripcion_guitarra {
+    padding: 14px;
+}
+
+.descripcion_guitarra strong{
+    color: #B22222;
+}
+
+.guitarra .descripcion_guitarra h3 {
+    font-family: Georgia, "Times New Roman", serif;
+    color: #D4AF37;
+    font-size: 17px;
+    margin-bottom: 8px;
+}
+
+.guitarra .descripcion_guitarra p {
+    font-size: 13px;
+    color: #bbb;
+    line-height: 1.6;
+}
+.footer {
+    background-color: #1E1E1E;
+    border-top: 3px;
+    border-top-style: solid;
+    border-top-color: #B22222;
+    text-align: center;
+    padding: 24px;
+    color: #888;
+    font-size: 13px;
+    margin-top: 60px;
+}
+
+.footer strong {
+    color: #D4AF37;
+}
